@@ -17,11 +17,11 @@
 <!-- steam-box-recent start -->
 🎮 Recently played Steam games
 ```text
+🎮 DOOM Eternal                     🕘 33 hrs 16 mins
 🎮 Crysis Remastered                🕘 9 hrs 21 mins
 🎮 SCP – Containment Breach         🕘 1 hrs 5 mins
 🎮 Sonic Mania                      🕘 0 hrs 17 mins
 🎮 Casualties: Unknown Demo         🕘 0 hrs 8 mins
-🎮 Kingdom Come: Deliverance        🕘 96 hrs 15 mins
 ```
 <!-- Powered by https://github.com/torresflo/steam-box-for-readme . -->
 <!-- steam-box-recent end -->
