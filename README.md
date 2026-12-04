@@ -19,6 +19,7 @@
 ```text
 🎮 DOOM Eternal                     🕘 33 hrs 16 mins
 🎮 Crysis Remastered                🕘 9 hrs 21 mins
+🎮 Road to Vostok Demo              🕘 0 hrs 14 mins
 🎮 Casualties: Unknown Demo         🕘 0 hrs 8 mins
 ```
 <!-- Powered by https://github.com/torresflo/steam-box-for-readme . -->
