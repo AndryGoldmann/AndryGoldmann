@@ -17,11 +17,11 @@
 <!-- steam-box-recent start -->
 🎮 Recently played Steam games
 ```text
-🎮 DOOM Eternal                     🕘 33 hrs 16 mins
+🎮 DOOM Eternal                     🕘 37 hrs 15 mins
 🎮 Crysis Remastered                🕘 10 hrs 9 mins
+🎮 CRYPTARK                         🕘 3 hrs 15 mins
 🎮 Road to Vostok Demo              🕘 0 hrs 14 mins
 🎮 Casualties: Unknown Demo         🕘 0 hrs 8 mins
-🎮 VRChat                           🕘 25 hrs 23 mins
 ```
 <!-- Powered by https://github.com/torresflo/steam-box-for-readme . -->
 <!-- steam-box-recent end -->
