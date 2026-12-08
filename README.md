@@ -18,8 +18,8 @@
 🎮 Recently played Steam games
 ```text
 🎮 DOOM Eternal                     🕘 37 hrs 15 mins
+🎮 CRYPTARK                         🕘 3 hrs 28 mins
 🎮 Crysis Remastered                🕘 10 hrs 9 mins
-🎮 CRYPTARK                         🕘 3 hrs 15 mins
 🎮 Road to Vostok Demo              🕘 0 hrs 14 mins
 🎮 Casualties: Unknown Demo         🕘 0 hrs 8 mins
 ```
