@@ -17,7 +17,7 @@
 <!-- steam-box-recent start -->
 🎮 Recently played Steam games
 ```text
-🎮 Palworld                         🕘 7 hrs 31 mins
+🎮 Palworld                         🕘 11 hrs 29 mins
 🎮 DOOM Eternal                     🕘 40 hrs 0 mins
 🎮 CRYPTARK                         🕘 3 hrs 28 mins
 🎮 Crysis Remastered                🕘 10 hrs 9 mins
