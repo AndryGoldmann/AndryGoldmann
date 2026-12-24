@@ -19,6 +19,7 @@
 ```text
 🎮 Palworld                         🕘 11 hrs 29 mins
 🎮 DOOM Eternal                     🕘 42 hrs 26 mins
+🎮 MateEngine                       🕘 2 hrs 15 mins
 🎮 Kingdom Come: Deliverance        🕘 96 hrs 17 mins
 ```
 <!-- Powered by https://github.com/torresflo/steam-box-for-readme . -->
