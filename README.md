@@ -19,7 +19,7 @@
 ```text
 🎮 Palworld                         🕘 11 hrs 29 mins
 🎮 DOOM Eternal                     🕘 42 hrs 26 mins
-🎮 MateEngine                       🕘 2 hrs 26 mins
+🎮 MateEngine                       🕘 2 hrs 40 mins
 🎮 Kingdom Come: Deliverance        🕘 96 hrs 17 mins
 🎮 DARK SOULS™: REMASTERED          🕘 49 hrs 55 mins
 ```
