@@ -18,7 +18,6 @@
 🎮 Recently played Steam games
 ```text
 🎮 DOOM Eternal                     🕘 42 hrs 26 mins
-🎮 Palworld                         🕘 11 hrs 29 mins
 🎮 MateEngine                       🕘 3 hrs 2 mins
 🎮 Kingdom Come: Deliverance        🕘 96 hrs 17 mins
 🎮 DARK SOULS™: REMASTERED          🕘 49 hrs 55 mins
