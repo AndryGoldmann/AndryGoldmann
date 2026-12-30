@@ -17,8 +17,8 @@
 <!-- steam-box-recent start -->
 🎮 Recently played Steam games
 ```text
-🎮 DOOM Eternal                     🕘 42 hrs 26 mins
-🎮 MateEngine                       🕘 3 hrs 2 mins
+🎮 MateEngine                       🕘 3 hrs 26 mins
+🎮 CRYPTARK                         🕘 3 hrs 38 mins
 🎮 Kingdom Come: Deliverance        🕘 96 hrs 17 mins
 🎮 DARK SOULS™: REMASTERED          🕘 49 hrs 55 mins
 ```
